@@ -9,7 +9,7 @@
 name: Oleksandr Kuchera 
 located_in: Ukraine, Ivano-Frankivsk
 job: Affiliate marketing [buyer], Developer
-education: ["King Danylo University",]
+
 ```
 
 <p align="center">
@@ -19,16 +19,6 @@ education: ["King Danylo University",]
 
 ---
 
-
-### ⚙️ GitHub statistics:
-
-<table>
-  <tr>
-    <td>
-      <img height="195px" align="right" alt="webDev's Github Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=OleksandrKuchera&layout=compact&theme=vision-friendly-dark" />
-    </td>
-  </tr>
-</table>
 
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=OleksandrKuchera.visitor-badge)
 
