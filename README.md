@@ -48,7 +48,6 @@ interests: [Backend Engineering, System Design, DevOps, Machine Learning]
   <img width="40" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" title="Google API" />
   <img width="40" height="40" src="https://www.vectorlogo.zone/logos/telegram/telegram-icon.svg" title="Telegram Bot API" />
   <img width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/8/89/DiiaLogo.svg" title="Diia.Signature" />
-  <img width="40" height="40" src="https://info.edbo.gov.ua/header_net.svg" title="EDEBO" />
 </p>
 
 ---
